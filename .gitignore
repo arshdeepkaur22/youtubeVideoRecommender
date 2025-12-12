@@ -1,0 +1,22 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Environments
+env/
+venv/
+.venv/
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Heroku
+.heroku/
+
+# Jupyter
+.ipynb_checkpoints/
